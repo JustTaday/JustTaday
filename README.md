@@ -33,9 +33,9 @@ I am also available for custom software development. If you have a project idea,
 <img src="https://skillicons.dev/icons?i=discord" height="40" alt="discord logo"  /> <h3>My discord: Taday<h3
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-  <img alt="github-snake" src="https://githubusercontent.com" />
+  <source media="(prefers-color-scheme: dark)" srcset="../../blob/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../../blob/output/github-snake.svg" />
+  <img alt="github-snake" src="../../blob/output/github-snake.svg" />
 </picture>
 
 
