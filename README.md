@@ -35,7 +35,7 @@ I am also available for custom software development. If you have a project idea,
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JustTaday/JustTaday/refs/heads/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JustTaday/JustTaday/refs/heads/output/github-snake.svg" />
-  <img alt="github-snake" src="https://githubusercontent.com" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/JustTaday/JustTaday/refs/heads/output/github-snake-dark.svg" />
 </picture>
 
 
